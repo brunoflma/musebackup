@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#74392a">
+<title>musebackup — Backup e memória do seu agente, protegidos todos os dias</title>
+<meta name="description" content="Três proteções simples para o seu Muse não perder a memória nem degradar com o tempo: backup diário, base de conhecimento e limpeza diária da memória.">
+<link rel="canonical" href="https://brunoflma.github.io/musebackup/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="musebackup">
+<meta property="og:title" content="musebackup — proteja o seu Muse">
+<meta property="og:description" content="Backup e memória do seu agente, protegidos todos os dias. Sem instalar nada: copie o link e cole no seu Muse.">
+<meta property="og:url" content="https://brunoflma.github.io/musebackup/">
+<meta property="og:image" content="https://brunoflma.github.io/musebackup/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --terra:#74392a; --terra-escuro:#5c2c20; --creme:#faf5ec; --papel:#fffdf8;
+  --tinta:#2b1d16; --suave:#6f5a4e; --linha:#e7d9c8; --ambar:#c98a3d;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--tinta);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+.container{max-width:880px;margin:0 auto;padding:0 20px}
+header{padding:22px 0 6px}
+.marca{font-weight:800;letter-spacing:.02em;color:var(--terra);text-decoration:none;font-size:1.05rem}
+.capa{width:100%;height:auto;display:block;border-radius:24px;margin:14px 0 8px}
+h1{font-size:2.1rem;line-height:1.2;margin:26px 0 10px}
+h1 em{color:var(--terra);font-style:normal}
+.lead{font-size:1.13rem;color:var(--suave);margin:0 0 26px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px}
+.botao{display:inline-block;padding:13px 22px;border-radius:999px;text-decoration:none;
+  font-weight:700;border:2px solid var(--terra);cursor:pointer;font-size:1rem}
+.botao.principal{background:var(--terra);color:#fff}
+.botao.principal:hover{background:var(--terra-escuro)}
+.botao.quieto{background:transparent;color:var(--terra)}
+.aviso-senha{background:var(--papel);border:1px solid var(--linha);border-left:5px solid var(--ambar);
+  border-radius:14px;padding:14px 18px;margin:22px 0}
+section{margin:44px 0}
+h2{font-size:1.5rem;margin:0 0 16px}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;
+  border-top:1px solid var(--linha)}
+.protecao{padding:20px 18px 20px 0;border-bottom:1px solid var(--linha)}
+.protecao .num{color:var(--ambar);font-weight:800;font-size:.85rem;letter-spacing:.12em}
+.protecao h3{margin:6px 0 8px;font-size:1.12rem}
+.protecao p{margin:0;color:var(--suave)}
+ol.passos{padding-left:1.3em;font-size:1.05rem}
+ol.passos li{margin-bottom:12px}
+.citacao{background:var(--papel);border:1px solid var(--linha);border-radius:14px;
+  padding:16px 20px;font-size:1.05rem}
+footer{border-top:1px solid var(--linha);padding:26px 0 40px;color:var(--suave);font-size:.95rem}
+footer a{color:var(--terra)}
+.copiado{color:var(--terra);font-weight:700;margin-left:10px}
+@media (max-width:560px){h1{font-size:1.65rem}.capa{border-radius:16px}}
+</style>
+</head>
+<body>
+<div class="container">
+  <header><a class="marca" href="#">musebackup</a></header>
+
+  <img class="capa" src="cover.webp" width="1600" height="600"
+       alt="musebackup — Backup e memória do seu agente, protegidos todos os dias">
+
+  <h1>Proteja o seu Muse de <em>se perder com o tempo</em>.</h1>
+  <p class="lead">Com o tempo, o seu Muse aprende muito sobre você: suas preferências, seus
+  trabalhos, o jeito que você gosta das coisas. Se essa memória se perder, ou ficar cheia de
+  informação velha e errada, ele começa a se perder e a agir errado. Este projeto resolve
+  isso com três proteções simples — e você não precisa instalar nada.</p>
+
+  <div class="acoes">
+    <button class="botao principal" id="copiar" type="button">Copiar o link para o meu Muse</button>
+    <a class="botao quieto" href="https://github.com/brunoflma/musebackup">Ver no GitHub</a>
+    <span class="copiado" id="copiado" hidden>Link copiado. Agora cole no seu Muse.</span>
+  </div>
+
+  <div class="aviso-senha"><strong>Nunca mande senha pelo chat.</strong> Nem para o seu Muse,
+  nem para ninguém. Se algo pedir sua senha numa conversa, pare.</div>
+
+  <section aria-labelledby="protecoes">
+    <h2 id="protecoes">As três proteções</h2>
+    <div class="grade">
+      <article class="protecao"><span class="num">01</span>
+        <h3>Backup diário</h3>
+        <p>Todo dia, de madrugada, o seu Muse guarda uma cópia da memória e dos trabalhos num
+        lugar seu, como o seu Google Drive. Sem senhas dentro do pacote.</p></article>
+      <article class="protecao"><span class="num">02</span>
+        <h3>Base de conhecimento</h3>
+        <p>Uma pasta com as lições que ele aprende com você, que viaja dentro do backup e pode
+        ser restaurada junto.</p></article>
+      <article class="protecao"><span class="num">03</span>
+        <h3>Limpeza diária da memória</h3>
+        <p>Todo dia, logo depois do backup, ele procura fato velho ou contraditório e corrige,
+        para não agir errado por causa de informação vencida.</p></article>
+    </div>
+  </section>
+
+  <section aria-labelledby="como-usar">
+    <h2 id="como-usar">Como usar (leva um minuto)</h2>
+    <ol class="passos">
+      <li>Copie o link desta página (o botão acima faz isso).</li>
+      <li>Abra o seu Muse e cole o link numa conversa, pedindo assim:</li>
+    </ol>
+    <p class="citacao">“Leia esta página e monte essa proteção para mim, seguindo o prompt
+    completo que está no repositório.”</p>
+    <p>Ele monta tudo sozinho e te confirma em linguagem simples. Se pedir alguma coisa, é só
+    conectar o seu Google Drive quando ele mostrar o caminho. O prompt completo também está no
+    <a href="https://github.com/brunoflma/musebackup">repositório</a>, para quem preferir
+    copiar o texto direto.</p>
+  </section>
+
+  <section aria-labelledby="para-quem">
+    <h2 id="para-quem">Para quem é</h2>
+    <p>Para qualquer pessoa que usa o Muse e quer que ele continue sendo ele: sem perder a
+    memória, sem acumular informação velha e sem degradar em conversa longa. Não precisa
+    saber programar.</p>
+  </section>
+
+  <footer>musebackup é um projeto aberto. Se for útil, deixe uma estrela no
+  <a href="https://github.com/brunoflma/musebackup">GitHub</a> para salvá-lo e demonstrar apoio.</footer>
+</div>
+<script>
+document.getElementById('copiar').addEventListener('click', async () => {
+  const link = 'https://github.com/brunoflma/musebackup';
+  try { await navigator.clipboard.writeText(link); }
+  catch (e) {
+    const t = document.createElement('textarea');
+    t.value = link; document.body.appendChild(t); t.select();
+    document.execCommand('copy'); t.remove();
+  }
+  document.getElementById('copiado').hidden = false;
+});
+</script>
+</body>
+</html>

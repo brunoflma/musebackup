@@ -1,6 +1,8 @@
-![musebackup — Backup e memória do seu agente, protegidos todos os dias](capa.webp)
+<img src="docs/cover.webp" width="100%" alt="musebackup — Backup e memória do seu agente, protegidos todos os dias">
 
 # Muse Backup — proteja o seu Muse
+
+**[Conheça a página do musebackup ↗](https://brunoflma.github.io/musebackup/)**
 
 Com o tempo, o seu Muse aprende muito sobre você: suas preferências, seus trabalhos, o jeito que você gosta das coisas. Se essa memória se perder, ou ficar cheia de informação velha e errada, ele começa a se perder e a agir errado.
 
