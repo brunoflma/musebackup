@@ -11,7 +11,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="musebackup">
 <meta property="og:title" content="musebackup — proteja o seu Muse">
-<meta property="og:description" content="Backup e memória do seu agente, protegidos todos os dias. Sem instalar nada: copie o link e cole no seu Muse.">
+<meta property="og:description" content="Backup e memória do seu agente, protegidos todos os dias. Sem instalar nada: copie a mensagem pronta e cole no seu Muse.">
 <meta property="og:url" content="https://brunoflma.github.io/musebackup/">
 <meta property="og:image" content="https://brunoflma.github.io/musebackup/cover.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -70,9 +70,9 @@ footer a{color:var(--terra)}
   isso com três proteções simples — e você não precisa instalar nada.</p>
 
   <div class="acoes">
-    <button class="botao principal" id="copiar" type="button">Copiar o link para o meu Muse</button>
+    <button class="botao principal" id="copiar" type="button">Copiar a mensagem para o meu Muse</button>
     <a class="botao quieto" href="https://github.com/brunoflma/musebackup">Ver no GitHub</a>
-    <span class="copiado" id="copiado" hidden>Link copiado. Agora cole no seu Muse.</span>
+    <span class="copiado" id="copiado" hidden>Mensagem copiada. Agora é só colar no seu Muse e enviar.</span>
   </div>
 
   <div class="aviso-senha"><strong>Nunca mande senha pelo chat.</strong> Nem para o seu Muse,
@@ -99,11 +99,12 @@ footer a{color:var(--terra)}
   <section aria-labelledby="como-usar">
     <h2 id="como-usar">Como usar (leva um minuto)</h2>
     <ol class="passos">
-      <li>Copie o link desta página (o botão acima faz isso).</li>
-      <li>Abra o seu Muse e cole o link numa conversa, pedindo assim:</li>
+      <li>Toque no botão acima: ele copia a mensagem pronta.</li>
+      <li>Abra o seu Muse, cole a mensagem numa conversa e envie. Não precisa escrever mais nada:</li>
     </ol>
-    <p class="citacao">“Leia esta página e monte essa proteção para mim, seguindo o prompt
-    completo que está no repositório.”</p>
+    <p class="citacao">“Leia https://github.com/brunoflma/musebackup e monte essa proteção
+    para mim, seguindo o prompt completo que está lá. Me confirme em linguagem simples quando
+    estiver pronto e provado.”</p>
     <p>Ele monta tudo sozinho e te confirma em linguagem simples. Se pedir alguma coisa, é só
     conectar o seu Google Drive quando ele mostrar o caminho. O prompt completo também está no
     <a href="https://github.com/brunoflma/musebackup">repositório</a>, para quem preferir
@@ -122,11 +123,11 @@ footer a{color:var(--terra)}
 </div>
 <script>
 document.getElementById('copiar').addEventListener('click', async () => {
-  const link = 'https://github.com/brunoflma/musebackup';
-  try { await navigator.clipboard.writeText(link); }
+  const mensagem = 'Leia https://github.com/brunoflma/musebackup e monte essa proteção para mim, seguindo o prompt completo que está lá. Me confirme em linguagem simples quando estiver pronto e provado.';
+  try { await navigator.clipboard.writeText(mensagem); }
   catch (e) {
     const t = document.createElement('textarea');
-    t.value = link; document.body.appendChild(t); t.select();
+    t.value = mensagem; document.body.appendChild(t); t.select();
     document.execCommand('copy'); t.remove();
   }
   document.getElementById('copiado').hidden = false;
