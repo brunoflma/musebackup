@@ -24,8 +24,11 @@
 body{margin:0;background:var(--creme);color:var(--tinta);
   font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
 .container{max-width:880px;margin:0 auto;padding:0 20px}
-header{padding:22px 0 6px}
+header{padding:22px 0 6px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .marca{font-weight:800;letter-spacing:.02em;color:var(--terra);text-decoration:none;font-size:1.05rem}
+.nav-avaliar{display:inline-block;padding:9px 18px;border-radius:999px;text-decoration:none;
+  font-weight:700;border:2px solid var(--terra);color:var(--terra);font-size:.95rem}
+.nav-avaliar:hover{background:var(--terra);color:#fff}
 .capa{width:100%;height:auto;display:block;border-radius:24px;margin:14px 0 8px}
 h1{font-size:2.1rem;line-height:1.2;margin:26px 0 10px}
 h1 em{color:var(--terra);font-style:normal}
@@ -58,7 +61,9 @@ footer a{color:var(--terra)}
 </head>
 <body>
 <div class="container">
-  <header><a class="marca" href="#">musebackup</a></header>
+  <header><a class="marca" href="#">musebackup</a>
+    <nav aria-label="Navegação principal"><a class="nav-avaliar" href="https://github.com/brunoflma/musebackup" target="_blank" rel="noopener noreferrer">☆ Avaliar no GitHub ↗</a></nav>
+  </header>
 
   <img class="capa" src="cover.webp" width="1600" height="600"
        alt="musebackup — Backup e memória do seu agente, protegidos todos os dias">

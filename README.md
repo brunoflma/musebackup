@@ -4,6 +4,8 @@
 
 **[Conheça a página do musebackup ↗](https://brunoflma.github.io/musebackup/)**
 
+Se o musebackup for útil, use **Star** no topo do repositório para salvá-lo e demonstrar apoio. A estrela é opcional; o projeto está aberto para você usar e avaliar.
+
 Com o tempo, o seu Muse aprende muito sobre você: suas preferências, seus trabalhos, o jeito que você gosta das coisas. Se essa memória se perder, ou ficar cheia de informação velha e errada, ele começa a se perder e a agir errado.
 
 Este projeto resolve isso com três proteções simples:
