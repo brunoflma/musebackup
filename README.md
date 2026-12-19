@@ -8,11 +8,12 @@ Se o musebackup for útil, use **Star** no topo do repositório para salvá-lo e
 
 Com o tempo, o seu Muse aprende muito sobre você: suas preferências, seus trabalhos, o jeito que você gosta das coisas. Se essa memória se perder, ou ficar cheia de informação velha e errada, ele começa a se perder e a agir errado.
 
-Este projeto resolve isso com três proteções simples:
+Este projeto resolve isso com quatro proteções simples:
 
 1. **Backup diário** — todo dia, de madrugada, o seu Muse guarda uma cópia da memória e dos trabalhos num lugar seu, como o seu Google Drive. Sem senhas dentro do pacote.
 2. **Base de conhecimento** — uma pasta com as lições que ele aprende com você, que viaja dentro do backup e pode ser restaurada junto.
 3. **Limpeza diária da memória** — todo dia, logo depois do backup, ele procura fato velho ou contraditório e corrige, para não agir errado por causa de informação vencida.
+4. **Memória consultável** — decisões, experimentos, regras e aprendizados numa planilha Google nativa, ligada como fonte a um caderno do NotebookLM. Você pergunta à própria memória por que uma escolha foi feita e o que já falhou, com citações; linha nova na planilha sincroniza sem reenviar arquivo.
 
 ## Como usar (leva um minuto)
 
@@ -35,7 +36,7 @@ Se preferir, copie o texto abaixo e cole direto no seu Muse. É o mesmo conteúd
 
 Quero que você monte, para mim, uma proteção contra você se perder e degradar com o tempo. Faça tudo você mesmo, sem me pedir para executar comandos, e me traga o resultado pronto e conferido. Se alguma parte depender de mim, me avise na hora e explique, em linguagem simples, do que se trata e o que eu preciso fazer. Nunca me peça senha pelo chat.
 
-O que eu quero, em três partes:
+O que eu quero, em quatro partes:
 
 ### 1. Backup diário de você mesmo
 
@@ -61,7 +62,15 @@ O que eu quero, em três partes:
 - Uma vez por semana, faça uma auditoria mais profunda da memória, somente leitura, e me traga os achados com proposta de correção em fases para eu aprovar.
 - E uma regra permanente: se uma conversa ficar longa e você começar a repetir erro, esquecer instrução ou fugir do tema, não insista nela. Me avise, gere um documento curto de transferência com o estado atual e proponha trocar de sessão.
 
-No final, me confirme em linguagem simples: onde o backup fica e a que horas roda, se o primeiro backup já foi feito e conferido, onde a base de conhecimento mora e quantas páginas ela já tem, a que horas a rotina diária roda e quando é a primeira, e o que depende de mim, se depender alguma coisa.
+### 4. Memória consultável em planilha + NotebookLM
+
+- Crie uma planilha Google nativa (não uma cópia .xlsx convertida) com quatro abas: Decisões, Experimentos, Regras e Aprendizados. Cada linha registra data, tema, contexto, escolha ou tentativa, motivo, alternativas consideradas, resultado/status e fonte.
+- Semeie só com registro generalizável e útil: decisões importantes, testes que deram errado, regras com justificativa e lições aprendidas. Nunca coloque senha, chave, dado pessoal sensível, conteúdo privado de caso ou estado passageiro nessa planilha.
+- Adicione a planilha como fonte de um caderno do NotebookLM. Se o Google Sheets ainda não estiver conectado, me mostre o caminho para conectar e espere eu conectar; a escrita futura deve ser direto na planilha nativa, nunca enviando um .xlsx por cima dela.
+- Prove a sincronização de verdade: acrescente uma linha nova de prova na planilha, espere sincronizar e pergunte ao caderno por essa linha, exigindo resposta com citação da fonte. Se o caderno não enxergar a linha nova sem reenvio de arquivo, ainda não está pronto: diagnostique e corrija antes de me dizer que implantou.
+- Regra permanente de uso: antes de repetir uma tarefa, experimento ou decisão semelhante, consulte essa memória e me avise se já foi tentado, com que resultado e por quê. Conclusão nova volta como linha nova na aba certa, fechando o ciclo.
+
+No final, me confirme em linguagem simples: onde o backup fica e a que horas roda, se o primeiro backup já foi feito e conferido, onde a base de conhecimento mora e quantas páginas ela já tem, a que horas a rotina diária roda e quando é a primeira, onde ficam a planilha de memória consultável e o caderno do NotebookLM e como a sincronização foi provada com linha nova e citação, e o que depende de mim, se depender alguma coisa.
 
 ---
 
